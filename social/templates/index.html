@@ -1,0 +1,25 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mini Social</title>
+  <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+  <h1>Mini Social</h1>
+  <p id="status"></p>
+  <input id="username" placeholder="Username">
+  <input id="password" type="password" placeholder="Password">
+  <button id="register">Register</button>
+  <button id="login">Log in</button>
+  <button id="logout">Log out</button>
+  <hr>
+  <textarea id="content" maxlength="500" placeholder="What's on your mind?"></textarea>
+  <button id="publish">Post</button>
+  <section id="profile"></section>
+  <div id="feed"></div>
+  <script src="{% static 'app.js' %}"></script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+django==6.1.4
+dj-database-url
+psycopg[binary]
+gunicorn
+whitenoise
