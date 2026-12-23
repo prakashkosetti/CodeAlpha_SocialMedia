@@ -15,3 +15,5 @@ py manage.py runserver
 ```
 
 Open http://127.0.0.1:8000
+
+**Live demo:** https://codealpha-socialmedia-p2hn.onrender.com
